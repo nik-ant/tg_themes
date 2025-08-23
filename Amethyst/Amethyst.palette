@@ -1,6 +1,7 @@
+name: Amethyst
+shortname: Amethyst //Link
 isDark: 1
 tinted: 1
-//Fallback for parameters which didn't define. Available values=day, dayClassic, dark, nightAccent
 parent: nightAccent
 copyright: Telegram
 basicAccent: #2EA6FF
@@ -116,7 +117,6 @@ revealAction_warning_background: #CD7800
 revealAction_warning_foreground: #FFFFFF
 revealAction_inactive_background: #26384C
 revealAction_inactive_foreground: #FFFFFF
-//Parameter is usually using for minimalistic chat mode, but also works as fallback for bubbles if wallpaper not installed
 chatBackground: #19161D
 listBackground: #1C1921
 listGrayText: #B1C3D5
@@ -124,5 +124,4 @@ grayHighlight: #282430
 focusAnimationColor: #68A8E2
 vibrant: #8080800F
 premium: #B93FF0
-//Parameter only affects bubble chat mode. Available values=none, builtin, hexColor or url to cloud backgound like a t.me/bg/%slug%
 wallpaper: none

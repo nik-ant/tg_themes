@@ -1,6 +1,7 @@
+name: Vintage Blue
+shortname: Vintage Blue //Link
 isDark: 1
 tinted: 1
-//Fallback for parameters which didn't define. Available values=day, dayClassic, dark, nightAccent
 parent: nightAccent
 copyright: Telegram
 basicAccent: #2EA6FF
@@ -115,11 +116,11 @@ revealAction_warning_background: #CD7800
 revealAction_warning_foreground: #FFFFFF
 revealAction_inactive_background: #26384C
 revealAction_inactive_foreground: #FFFFFF
-//Parameter is usually using for minimalistic chat mode, but also works as fallback for bubbles if wallpaper not installed
 chatBackground: #18222D
 listBackground: #131415
 listGrayText: #B1C3D5
 grayHighlight: #161F29
 focusAnimationColor: #68A8E2
-//Parameter only affects bubble chat mode. Available values=none, builtin, hexColor or url to cloud backgound like a t.me/bg/%slug%
+vibrant: #8080801A
+premium: #B93FF0
 wallpaper: none
